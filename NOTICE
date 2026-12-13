@@ -1,0 +1,14 @@
+Tri Voice Drums notices
+=======================
+
+Licence: GNU General Public License v3 or later (see LICENSE).
+
+Drum, Snare, and FM Hat synthesis is a C++ port of the author's
+TriVoice1Drum / TriVoice2Snare / TriVoice3FMHat Swift modules from
+the Music Software Modular (Virak) project (GPL-3.0), including the
+shared drive and sample-rate-reduction helpers. The Hat tone
+one-pole highpass stage restores the earliest version of that
+module's design.
+
+The master saturation/compression stage is a frozen copy of the
+processMaster stage from DigiDream Drums (Warrior Audio Labs).

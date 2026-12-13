@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="600" viewBox="0 0 460 600">
+<rect width="460" height="600" fill="#1f1f1f"/>
+<rect x="5" y="5" width="450" height="590" rx="4" fill="none" stroke="#555" stroke-width="1"/>
+<text x="230" y="16" fill="#f0f0f0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">Tri Voice Drums</text>
+<text x="230" y="28" fill="#b0b0b0" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Drum · Snare · FM Hat</text>
+<text x="230" y="24" fill="#f0f0f0" font-family="Arial, sans-serif" font-size="8" font-weight="bold" text-anchor="middle">MASTER</text><line x1="16" y1="32" x2="444" y2="32" stroke="#444" stroke-width="1"/>
+<text x="230" y="136" fill="#f0f0f0" font-family="Arial, sans-serif" font-size="8" font-weight="bold" text-anchor="middle">DRUM</text><line x1="16" y1="142" x2="444" y2="142" stroke="#444" stroke-width="1"/>
+<text x="230" y="292" fill="#f0f0f0" font-family="Arial, sans-serif" font-size="8" font-weight="bold" text-anchor="middle">SNARE</text><line x1="16" y1="298" x2="444" y2="298" stroke="#444" stroke-width="1"/>
+<text x="230" y="448" fill="#f0f0f0" font-family="Arial, sans-serif" font-size="8" font-weight="bold" text-anchor="middle">FM HAT</text><line x1="16" y1="454" x2="444" y2="454" stroke="#444" stroke-width="1"/>
+
+
+
+
+<text x="30" y="140" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Main Wave</text>
+<text x="78" y="140" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Pitch</text>
+<text x="126" y="140" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Pitch Env</text>
+<text x="174" y="140" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Pitch Dec</text>
+<text x="222" y="140" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">FM Mode</text>
+<text x="270" y="140" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">FM Amt</text>
+<text x="318" y="140" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">FM Ratio</text>
+<text x="366" y="140" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">FM Wave</text>
+<text x="414" y="140" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Amp Dec</text>
+<text x="30" y="188" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Click Amt</text>
+<text x="78" y="188" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Click Dec</text>
+<text x="126" y="188" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Filt Type</text>
+<text x="174" y="188" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Cutoff</text>
+<text x="222" y="188" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Reson</text>
+<text x="270" y="188" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Drive</text>
+<text x="318" y="188" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">SR Reduc</text>
+<text x="366" y="188" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Out Level</text>
+<text x="30" y="246" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Tone Wave</text>
+<text x="78" y="246" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Pitch</text>
+<text x="126" y="246" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Pitch Env</text>
+<text x="174" y="246" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Pitch Dec</text>
+<text x="222" y="246" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Tone</text>
+<text x="270" y="246" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Noise</text>
+<text x="318" y="246" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Amp Dec</text>
+<text x="366" y="246" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Noise Dec</text>
+<text x="30" y="296" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Filt Mode</text>
+<text x="78" y="296" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Filt Type</text>
+<text x="126" y="296" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Cutoff</text>
+<text x="174" y="296" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Reson</text>
+<text x="222" y="296" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Click Amt</text>
+<text x="270" y="296" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Click Dec</text>
+<text x="318" y="296" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Drive</text>
+<text x="366" y="296" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">SR Reduc</text>
+<text x="414" y="296" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Out Level</text>
+<text x="30" y="344" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Pitch</text>
+<text x="78" y="344" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Decay</text>
+<text x="126" y="344" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">FM Ratio A</text>
+<text x="174" y="344" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">FM Ratio B</text>
+<text x="222" y="344" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">FM Amt A</text>
+<text x="270" y="344" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">FM Amt B</text>
+<text x="318" y="344" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Tone</text>
+<text x="366" y="344" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Filt Type</text>
+<text x="30" y="402" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Cutoff</text>
+<text x="78" y="402" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Reson</text>
+<text x="126" y="402" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Drive</text>
+<text x="174" y="402" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">SR Reduc</text>
+<text x="222" y="402" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Out Level</text>
+<text x="270" y="402" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Trig</text>
+<text x="318" y="402" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Accent</text>
+<text x="366" y="402" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Pitch CV</text>
+<text x="414" y="402" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">FM CV</text>
+<text x="30" y="452" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Cut CV</text>
+<text x="78" y="452" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Drive CV</text>
+<text x="126" y="452" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">SR CV</text>
+<text x="174" y="452" fill="#f0f0f0" font-family="Arial, sans-serif" font-size="6.5" font-weight="bold" text-anchor="middle">Audio Out</text>
+<text x="222" y="452" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Trig</text>
+<text x="270" y="452" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Accent</text>
+<text x="318" y="452" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Pitch CV</text>
+<text x="366" y="452" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Tone CV</text>
+<text x="414" y="452" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Noise CV</text>
+<text x="30" y="500" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Cut CV</text>
+<text x="78" y="500" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Drive CV</text>
+<text x="126" y="500" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">SR CV</text>
+<text x="174" y="500" fill="#f0f0f0" font-family="Arial, sans-serif" font-size="6.5" font-weight="bold" text-anchor="middle">Audio Out</text>
+<text x="30" y="558" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Trig</text>
+<text x="78" y="558" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Choke</text>
+<text x="126" y="558" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Accent</text>
+<text x="174" y="558" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Pitch CV</text>
+<text x="222" y="558" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Decay CV</text>
+<text x="270" y="558" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">FM CV</text>
+<text x="318" y="558" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Drive CV</text>
+<text x="366" y="558" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">SR CV</text>
+<text x="414" y="558" fill="#f0f0f0" font-family="Arial, sans-serif" font-size="6.5" font-weight="bold" text-anchor="middle">Audio Out</text>
+<text x="30" y="28" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Saturation</text>
+<text x="78" y="28" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Compressor</text>
+<text x="126" y="28" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Mix Level</text>
+<text x="174" y="28" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Part Mode</text>
+<text x="30" y="82" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Sat CV</text>
+<text x="78" y="82" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Comp CV</text>
+<text x="126" y="82" fill="#f0f0f0" font-family="Arial, sans-serif" font-size="7" font-weight="bold" text-anchor="middle">Mix Out</text>
+</svg>

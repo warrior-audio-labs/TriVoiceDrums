@@ -1,0 +1,26 @@
+{
+  "slug": "TriVoiceDrums",
+  "name": "Tri Voice Drums",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Warrior Audio Labs",
+  "author": "Warrior Audio Labs",
+  "authorEmail": "",
+  "authorUrl": "https://github.com/warrior-audio-labs",
+  "pluginUrl": "https://github.com/warrior-audio-labs/TriVoiceDrums",
+  "manualUrl": "https://github.com/warrior-audio-labs/TriVoiceDrums",
+  "sourceUrl": "https://github.com/warrior-audio-labs/TriVoiceDrums",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "TriVoiceDrums",
+      "name": "Tri Voice Drums",
+      "description": "Three-part drum synthesis \u2014 drum, snare and FM hi-hat voices with master saturation and compression, accessible for RackAccess.",
+      "tags": [
+        "Drum",
+        "Utility"
+      ]
+    }
+  ]
+}
