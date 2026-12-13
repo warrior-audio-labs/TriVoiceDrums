@@ -1,10 +1,6 @@
 # Tri Voice Drums
 
-<!-- OWNER DESCRIPTION TEXT GOES HERE: the module owner will type/paste the
-     description of what this module is. The agent replaces this comment block
-     with that verbatim text. Everything below is written by the agent. -->
-
-_Placeholder — module description to be supplied by the owner._
+This is Tri Voice Drums, a plugin for VCV rack. It is essentially three modules that make up a complete digital drum machine. These modules also have compression and saturation, distortion and sample rate reduction. I wanted access to digital drum synthesis for a long time, so with the advent of rack access, this felt like the perfect time to see if I could get it. This plugin was vibe-coded with AI, OpenCode specifically. I am not a software developer and I do not claim to be. If you are a user then feel free to enjoy this plugin. And if you are a developer and feel that you can make a meaningful contribution to the development of this plugin, then please feel free to submit your contributions for review.
 
 A three-part drum synthesis module for VCV Rack with RackAccess-first design:
 a drum voice (oscillator with FM/mix, pitch envelope, click, filter, drive,
